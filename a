@@ -1,0 +1,609 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "http://example.org/iiif/Fr899_ExTrait_30v_64r.json",
+  "@type": "sc:Manifest",
+  "label": "BnF, fr. 899 — Extrait fol. 30v–64r",
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "@id": "http://example.org/iiif/Fr899_ExTrait_30v_64r/sequence/normal",
+      "canvases": [
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f30",
+          "@type": "sc:Canvas",
+          "label": "f30",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f30",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f30/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f31",
+          "@type": "sc:Canvas",
+          "label": "f31",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f31",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f31/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f32",
+          "@type": "sc:Canvas",
+          "label": "f32",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f32",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f32/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f33",
+          "@type": "sc:Canvas",
+          "label": "f33",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f33",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f33/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f34",
+          "@type": "sc:Canvas",
+          "label": "f34",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f34",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f34/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f35",
+          "@type": "sc:Canvas",
+          "label": "f35",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f35",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f35/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f36",
+          "@type": "sc:Canvas",
+          "label": "f36",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f36",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f36/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f37",
+          "@type": "sc:Canvas",
+          "label": "f37",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f37",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f37/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f38",
+          "@type": "sc:Canvas",
+          "label": "f38",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f38",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f38/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f39",
+          "@type": "sc:Canvas",
+          "label": "f39",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f39",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f39/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f40",
+          "@type": "sc:Canvas",
+          "label": "f40",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f40",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f40/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f41",
+          "@type": "sc:Canvas",
+          "label": "f41",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f41",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f41/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f42",
+          "@type": "sc:Canvas",
+          "label": "f42",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f42",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f42/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f43",
+          "@type": "sc:Canvas",
+          "label": "f43",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f43",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f43/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f44",
+          "@type": "sc:Canvas",
+          "label": "f44",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f44",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f44/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f45",
+          "@type": "sc:Canvas",
+          "label": "f45",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f45",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f45/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f46",
+          "@type": "sc:Canvas",
+          "label": "f46",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f46",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f46/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f47",
+          "@type": "sc:Canvas",
+          "label": "f47",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f47",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f47/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f48",
+          "@type": "sc:Canvas",
+          "label": "f48",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f48",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f48/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f49",
+          "@type": "sc:Canvas",
+          "label": "f49",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f49",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f49/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f50",
+          "@type": "sc:Canvas",
+          "label": "f50",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f50",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f50/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f51",
+          "@type": "sc:Canvas",
+          "label": "f51",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f51",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f51/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f52",
+          "@type": "sc:Canvas",
+          "label": "f52",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f52",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f52/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f53",
+          "@type": "sc:Canvas",
+          "label": "f53",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f53",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f53/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f54",
+          "@type": "sc:Canvas",
+          "label": "f54",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f54",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f54/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f55",
+          "@type": "sc:Canvas",
+          "label": "f55",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f55",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f55/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f56",
+          "@type": "sc:Canvas",
+          "label": "f56",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f56",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f56/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f57",
+          "@type": "sc:Canvas",
+          "label": "f57",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f57",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f57/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f58",
+          "@type": "sc:Canvas",
+          "label": "f58",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f58",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f58/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f59",
+          "@type": "sc:Canvas",
+          "label": "f59",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f59",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f59/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f60",
+          "@type": "sc:Canvas",
+          "label": "f60",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f60",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f60/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f61",
+          "@type": "sc:Canvas",
+          "label": "f61",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f61",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f61/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f62",
+          "@type": "sc:Canvas",
+          "label": "f62",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f62",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f62/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f63",
+          "@type": "sc:Canvas",
+          "label": "f63",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f63",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f63/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f64",
+          "@type": "sc:Canvas",
+          "label": "f64",
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/canvas/f64",
+              "resource": {
+                "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90068265/f64/full/2000,/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
